@@ -23,29 +23,29 @@ I build and ship full-stack web applications with Next.js, Express.js, PostgreSQ
   <!-- Languages & Frameworks -->
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
 </p>
 <p align="center">
-  <!-- Architecture & Systems -->
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+  <!-- Backend, Databases & Caching -->
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
   <img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
 </p>
 <p align="center">
-  <!-- DevOps & Tools -->
+  <!-- Testing, DevOps & Cloud -->
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Playwright-45BA4B?style=for-the-badge&logo=playwright&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"/>
   <img src="https://img.shields.io/badge/Stripe_API-635BFF?style=for-the-badge&logo=stripe&logoColor=white"/>
 </p>
 
@@ -55,8 +55,8 @@ I build and ship full-stack web applications with Next.js, Express.js, PostgreSQ
 
 - **Education:** Bachelor of Computer Applications (Artificial Intelligence), Parul University (Aug 2022 – Apr 2025)
 - **Work Experience:**
-  - **Independent Contractor (Freelance Full-Stack Developer)** *(Jul 2025 – Jul 2026)*: Replaced legacy Google Sheets/Forms/AppsScript workflows for 15–20 employees with a production Next.js, TypeScript, Express, and PostgreSQL application, reducing manual data-entry errors by 70–80%. Engineered bulker/godown inventory tracking with TanStack Query pre-fetching, cutting gate check-in time by ~60–70% across 50+ bulkers/day. Architected 3-tier RBAC with API-key gating.
-  - **Web Development Intern at Arth Consultancy Services** *(Dec 2024 – Mar 2025)*: Built full-stack features with React (Vite), Bootstrap, and Django REST Framework. Implemented secure JWT authentication with automated silent token rotation via Axios response interceptors.
+  - **Software Engineer (Contract) — Logistics Operations Platform** *(Jul 2025 – Jul 2026)*: Replaced legacy Google Sheets/Forms workflows with a Next.js, Express.js, and PostgreSQL ERP used daily by 25+ staff (90% fewer data-entry errors via Zod validation and relational constraints). Cut 1–2 min manual gate check-ins for 50+ bulkers/day to near-instant UI updates with TanStack Query optimistic updates, typeahead prefetching, and indexed PostgreSQL permit lookups; synced live dispatch tables via Redis Pub/Sub over SSE with a single shared subscriber. Secured auth and KYC/bank data with JWE tokens, Redis cache-aside, single-device session enforcement, an atomic Redis Lua sliding-window rate limiter, AES-256 field-level encryption, RBAC, and origin API-key gating, backed by a gated GitHub Actions CI/CD pipeline running Vitest + Supertest integration tests against containerized PostgreSQL and Redis.
+  - **Web Development Intern at Arth Consultancy Services** *(Dec 2024 – Mar 2025)*: Built full-stack features with React.js, Django REST Framework, and secure JWT authentication, using Axios interceptors to silently rotate access tokens on 401 responses without interrupting user sessions.
 
 ---
 
